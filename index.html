@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aniket Jadhav | Accountant & Financial Advisor</title>
+<!-- Google font;space grotesk (neo-brutalism ke liye best bold font)-->
+ <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <!-- Apni CSS file ko connect kar rahe hain -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">  
+</head>
+<body>
+  
+  <!-- 1. Navbar -->
+   <nav class="navbar">
+   <div class="logo">Aniket Jadhav</div>
+   <ul class="nav-links">
+     <li><a href="#home">Home</a></li>
+     <li><a href="#experience">Experience</a></li>
+     <li><a href="#services">Services</a></li>
+     <li><a href="#contact">Contact</a>Hire Me</li>
+   </ul>
+ </nav>
+
+ <!-- 2. Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">Available for Tax & Audit Consulting</span>
+      <h1>Numbers made <span class="highlight">Simple</span>Taxes Made Stress-Free.</h1>
+      <p>Main ek Accountant hoon jo businesses aur individuals ko smart tax planning, GST filing aur financial clarity mein help karta hoon..</p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn-secondary">Explore Services</a>
+      <a href="#contact" class="btn-primary">book a call</a>
+    </div>
+    </div>
+  </header>
+<!-- 3. Services Section -->
+  <section id="services" class="section">
+    <h2 class="section-title">What I Do</h2>
+    <div class="cards-grid">
+      
+      <div class="card card-yellow">
+        <div class="card-num">01</div>
+        <h3>Tax Planning & ITR</h3>
+        <p>Individuals aur businesses ke liye smart tax saving strategies aur hassle-free Income Tax Return filing.</p>
+      </div>
+
+      <div class="card card-mint">
+        <div class="card-num">02</div>
+        <h3>GST & Compliance</h3>
+        <p>Monthly/Quarterly GST returns, registration, aur saare legal compliances bina kisi late penalty ke.</p>
+      </div>
+
+      <div class="card card-blue">
+        <div class="card-num">03</div>
+        <h3>Accounting & Audit</h3>
+        <p>Tally/Zoho bookkeeping, balance sheets, financial modeling aur statutory audits for growing businesses.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. EXPERIENCE SECTION -->
+  <section id="experience" class="section">
+    <h2 class="section-title">Experience</h2>
+    <div class="exp-list">
+      
+      <div class="exp-item">
+        <div class="exp-year">2023 – Present</div>
+        <div class="exp-details">
+          <h3>Senior Tax & Audit Consultant</h3>
+          <p>Independent Practice • 50+ SMEs aur freelancers ke accounts aur tax filings manage kar raha hoon.</p>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-year">2021 – 2023</div>
+        <div class="exp-details">
+          <h3>Accounts Executive</h3>
+          <p>Mehta & Co. Accountants • GST reconciliation, statutory audits aur corporate tax filings handle kiye.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+    <!-- 5. CONTACT SECTION -->
+  <section id="contact" class="section contact-section">
+    <h2 class="section-title">Let's Talk Numbers</h2>
+    <div class="contact-box">
+      <form id="contactForm">
+        <div class="input-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="e.g. Amit Verma" required>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="e.g. amit@company.com" required>
+        </div>
+
+        <div class="input-group">
+          <label for="message">How can I help?</label>
+          <textarea id="message" rows="4" placeholder="ITR filing, GST registration, or business audit..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary submit-btn">Send Message →</button>
+      </form>
+      <p id="formMessage" class="form-msg"></p>
+    </div>
+  </section>
+
+  <!-- 6. FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Aniket Jadhav — Built with clean numbers & bold borders.</p>
+  </footer>
+
+  <!-- 7. SIMPLE JAVASCRIPT -->
+  <script>
+    const form = document.getElementById('contactForm');
+    const msg = document.getElementById('formMessage');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // Page reload hone se rokta hai
+      const userName = document.getElementById('name').value;
+      msg.textContent = `Thanks ${userName}! Aapka message mil gaya hai, main jaldi contact karunga.`;
+      msg.style.display = 'block';
+      form.reset(); // Form khali kar deta hai
+    });
+  </script>
+
+</body>
+</html>

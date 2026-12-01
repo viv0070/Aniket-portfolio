@@ -1,0 +1,277 @@
+/* 1. basic reset and background */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #FFFDF5; /* Soft cream background */
+  color: #000000; /* Black text for high contrast */
+  line-height: 1.5;
+}
+a {
+  color: #000000; /* Black links for high contrast */
+  text-decoration: none;
+}
+
+/* 2. navbar styles */
+.navbar {
+  background-color: #FFFFFF; /* Soft cream background */
+  padding: 20px 8%; /* Padding for spacing */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #000000; /* Black border for separation */
+}
+.Logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background-color: #FFDE59; /* Yellow logo background */
+  padding: 6px 14px;
+  border: 3px solid #000000; /* Black border for separation */
+  box-shadow    : 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+.nav-links {
+  display: flex;
+  gap: 30px; /* Space between links */
+  list-style: none;
+  align-items: center;
+  font-weight: 600;
+}
+.btn-small {
+  background-color: #7ED957; /* Green button background */
+  padding: 8px 18px;
+  border: 3px solid #000000; /* Black border for separation */
+  transition: background-color 0.15s ease, color 0.3s ease; /* Smooth transition for hover effect */
+}
+.btn-small:hover {
+  transform: translate(2px , 2px); /* Slight movement on hover */
+box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Shadow effect on hover */
+}
+
+/* 3. hero section styles */
+.hero {
+    padding: 90px 8%; /* Padding for spacing */
+    max-width: 1200px; /* Limit width for better readability */
+}
+.badge {
+  display: inline-block;
+  background-color: #a8dadc; /* Teal badge background */
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  border: 3px solid #000000; /* Black border for separation */
+  box-shadow: inset 4px 4px 0px rgba(0, 0, 0, 0.1); /* Inset shadow for depth */
+  margin-bottom: 24px; /* Space below the badge */
+}
+.hero h1 {
+     font-size: 4rem;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+.highlight {
+  background-color: #FFDE59;
+  padding: 0 10px;
+  border: 3px solid #000000;
+}
+.hero p {
+  font-size: 1.2rem;
+  max-width: 650px;
+  margin-bottom: 36px;
+}
+/* 4. BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-primary, .btn-secondary {
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 14px 28px;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0px #000000;
+  transition: 0.15s ease;
+}
+
+.btn-primary {
+  background-color: #FFDE59;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+}
+/* button dabane wla effect */
+.btn-primary:hover, .btn-secondary:hover {
+  transform: translate(3px , 3px);
+  box-shadow: 3px 3px 0px #000000;
+}
+/* 5. COMMON SECTION STYLING */
+.section {
+  padding: 70px 8%;
+  border-top: 3px solid #000000;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  display: inline-block;
+  background-color: #FFFFFF;
+  padding: 8px 20px;
+  border: 3px solid #000000;
+  box-shadow: 5px 5px 0px #000000;
+}
+
+/* 6. SERVICES GRID & CARDS */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  padding: 30px;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0px #000000;
+  transition: 0.15s ease;
+}
+
+/* Hover par card thoda upar uthega */
+.card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0px #000000;
+}
+
+.card-yellow { background-color: #FFDE59; }
+.card-mint   { background-color: #7ED957; }
+.card-blue   { background-color: #A8DADC; }
+
+.card-num {
+  font-size: 1.1rem;
+  font-weight: 700;
+  background-color: #FFFFFF;
+  display: inline-block;
+  padding: 4px 10px;
+  border: 2px solid #000000;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+/* 7. EXPERIENCE LIST */
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 900px;
+}
+
+.exp-item {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  background-color: #FFFFFF;
+  padding: 24px;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0px #000000;
+}
+
+.exp-year {
+  background-color: #FF9F1C; /* Bright orange */
+  font-weight: 700;
+  padding: 6px 14px;
+  border: 2px solid #000000;
+  white-space: nowrap;
+}
+
+.exp-details h3 {
+  font-size: 1.35rem;
+  margin-bottom: 6px;
+}
+/* 8. CONTACT SECTION */
+.contact-section {
+  background-color: #FFDE59; /* Bright yellow section */
+}
+
+.contact-box {
+  background-color: #FFFFFF;
+  max-width: 600px;
+  padding: 36px;
+  border: 3px solid #000000;
+  box-shadow: 8px 8px 0px #000000;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 3px solid #000000;
+  background-color: #FFFDF5;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  background-color: #FFFFFF;
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.submit-btn {
+  width: 100%;
+  cursor: pointer;
+  background-color: #7ED957; /* Mint green */
+}
+
+.form-msg {
+  display: none;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #A8DADC;
+  border: 3px solid #000000;
+  font-weight: 700;
+}
+
+/* 9. FOOTER */
+.footer {
+  text-align: center;
+  padding: 24px 8%;
+  background-color: #000000;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+/* 10. MOBILE RESPONSIVE FIX */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .exp-item {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
